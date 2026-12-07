@@ -1,0 +1,75 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: about
+    label: About me (Home)
+    type: file
+    path: index.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: projects
+    label: Projects
+    type: file
+    path: projects.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: jobs
+    label: Employment opportunities
+    type: file
+    path: jobs-2.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: blog
+    label: Blog
+    type: file
+    path: blog.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: publications
+    label: Publications
+    type: file
+    path: publications.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: students
+    label: PhDs
+    type: file
+    path: students.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: consultancy
+    label: Consultancy
+    type: file
+    path: consultancy.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: contact
+    label: Contact
+    type: file
+    path: contact.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: cv
+    label: CV
+    type: file
+    path: cv.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }
+  - name: acm-chi15
+    label: ACM CHI'15
+    type: file
+    path: acm-chi15.md
+    fields:
+      - { name: title, label: Page Title, type: string, required: true }
+      - { name: body, label: Content, type: rich-text }

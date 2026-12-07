@@ -1,0 +1,374 @@
+/* Clean, responsive stylesheet preserving the Twenty Eleven look & feel */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 2em;
+  background: #e2e2e2;
+  color: #373737;
+  font: 300 15px/1.625 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.5em 1em;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+  z-index: 10000;
+}
+
+.skip-link:focus {
+  left: 1em;
+  top: 1em;
+}
+
+#page {
+  margin: 2em auto;
+  max-width: 1000px;
+  background: #fff;
+}
+
+/* Header */
+#branding {
+  border-top: 2px solid #bbb;
+  padding-bottom: 10px;
+  position: relative;
+  z-index: 100;
+}
+
+.header-inner {
+  margin: 0 7.6%;
+}
+
+#site-title {
+  margin: 0;
+  padding: 2.2em 0 0.15em;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#site-title a {
+  color: #111;
+  text-decoration: none;
+}
+
+#site-title a:hover,
+#site-title a:focus {
+  color: #1982d1;
+}
+
+#site-description {
+  margin: 0 0 2.5em;
+  color: #7a7a7a;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* Navigation */
+#access {
+  background: linear-gradient(#252525, #0a0a0a);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  width: 100%;
+  padding: 0.75em 7.6%;
+  background: transparent;
+  border: 0;
+  color: #eee;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu-toggle::before {
+  content: "☰ ";
+  margin-right: 0.4em;
+}
+
+#access ul.menu {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0 7.6%;
+  padding: 0;
+  font-size: 13px;
+}
+
+#access li {
+  position: relative;
+}
+
+#access a {
+  display: block;
+  padding: 0 1.2125em;
+  line-height: 3.333em;
+  color: #eee;
+  text-decoration: none;
+}
+
+#access li:first-child > a {
+  margin-left: -1.2125em;
+}
+
+#access .current-menu-item > a {
+  font-weight: 700;
+}
+
+#access li:hover > a,
+#access a:focus {
+  background: linear-gradient(#f9f9f9, #e5e5e5);
+  color: #373737;
+}
+
+/* Sub-menu */
+#access ul.sub-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 195px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
+  z-index: 200;
+}
+
+#access li:hover > ul.sub-menu,
+#access li:focus-within > ul.sub-menu {
+  display: block;
+}
+
+#access ul.sub-menu a {
+  background: #f9f9f9;
+  border-bottom: 1px dotted #ddd;
+  color: #444;
+  line-height: 1.4;
+  padding: 10px 12px;
+  margin-left: 0;
+}
+
+#access ul.sub-menu a:hover,
+#access ul.sub-menu a:focus {
+  background: #efefef;
+  color: #373737;
+}
+
+/* Main Content */
+#main {
+  padding: 1.625em 0 2.5em;
+}
+
+#content {
+  margin: 0 7.6%;
+}
+
+.entry-header,
+.entry-content {
+  margin: 0 auto;
+  max-width: 689px;
+}
+
+.entry-title {
+  margin: 0;
+  padding: 15px 0 0.3em;
+  color: #222;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.entry-content {
+  padding-top: 1.25em;
+  overflow-wrap: break-word;
+}
+
+.entry-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.entry-content h1,
+.entry-content h2 {
+  color: #000;
+  font-weight: 700;
+  margin: 1.5em 0 0.75em;
+  line-height: 1.3;
+}
+
+.entry-content h2 {
+  font-size: 20px;
+}
+
+.entry-content h3 {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 1.5em 0 0.5em;
+}
+
+.entry-content p {
+  margin: 0 0 1.4em;
+}
+
+.entry-content ul,
+.entry-content ol {
+  margin: 0 0 1.4em 2em;
+  padding: 0;
+}
+
+.entry-content ul {
+  list-style: square;
+}
+
+.entry-content li {
+  margin-bottom: 0.4em;
+}
+
+.entry-content blockquote {
+  font-family: Georgia, "Bitstream Charter", serif;
+  font-style: italic;
+  margin: 0 2em 1.4em;
+  color: #555;
+}
+
+/* Links */
+a {
+  color: #1982d1;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+/* Highlights (preserved from original content) */
+.highlight-red {
+  color: #cc0000;
+  font-weight: 700;
+}
+
+/* Media & Responsive Embeds */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+img.alignright {
+  float: right;
+  margin: 0.25em 0 1em 1.5em;
+}
+
+img.alignleft {
+  float: left;
+  margin: 0.25em 1.5em 1em 0;
+}
+
+.video-embed {
+  position: relative;
+  width: 100%;
+  max-width: 584px;
+  aspect-ratio: 16 / 9;
+  margin: 1em 0 1.625em;
+}
+
+.video-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 800px) {
+  body {
+    padding: 0;
+  }
+
+  #page {
+    margin: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .header-inner,
+  #content {
+    margin: 0 5%;
+  }
+
+  #site-title {
+    padding-top: 1.4em;
+    font-size: 24px;
+  }
+
+  #site-description {
+    margin-bottom: 1.5em;
+    font-size: 13px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  #access ul.menu {
+    display: none;
+    flex-direction: column;
+    margin: 0;
+  }
+
+  #access ul.menu.is-open {
+    display: flex;
+  }
+
+  #access li:first-child > a {
+    margin-left: 0;
+  }
+
+  #access a {
+    padding: 0.65em 5%;
+    line-height: 1.5;
+    border-top: 1px solid #333;
+  }
+
+  #access ul.sub-menu {
+    display: block;
+    position: static;
+    box-shadow: none;
+  }
+
+  #access ul.sub-menu a {
+    background: #1a1a1a;
+    color: #ddd;
+    border-bottom: 0;
+    border-top: 1px solid #2a2a2a;
+    padding: 0.6em 5% 0.6em 10%;
+  }
+
+  img.alignright,
+  img.alignleft {
+    float: none;
+    display: block;
+    margin: 0 auto 1.25em;
+  }
+
+  .entry-title {
+    font-size: 22px;
+  }
+}
