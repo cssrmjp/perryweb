@@ -8,6 +8,12 @@ kramdown:
   input: GFM
   hard_wrap: false
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
 exclude:
   - README.md
   - .pages.yml

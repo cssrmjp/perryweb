@@ -63,7 +63,15 @@
           </header>
           {% endif %}
           <div class="entry-content">
+            {% if page.photo %}
+            <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: site.title }}" class="alignright" width="215" height="259" loading="eager">
+            {% endif %}
             {{ content }}
+            {% if page.youtube_id %}
+            <div class="video-embed">
+              <iframe title="{{ page.youtube_title | default: 'Video' }}" src="https://www.youtube.com/embed/{{ page.youtube_id }}?feature=oembed" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            {% endif %}
           </div>
         </article>
       </div>
