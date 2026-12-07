@@ -84,7 +84,9 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Cycil, C. & **Perry, M.** (2012) Car journeys: space, interaction and behaviour. Discourse, Communication, Conversation Conference, Loughborough, March 21-23.
 
-» Cycil, C., Laurier, E. & **Perry, M.** (2012) The moving family car, media and new interactions. New Interaction Orders, New Mobile Publics Workshop, Lancaster, April 13-14. **» Perry, M.** (2009) Ethnographic and documentary field methods. In Love, S. (Ed.). *Handbook of mobile technology research methods*. New York: Nova.
+» Cycil, C., Laurier, E. & **Perry, M.** (2012) The moving family car, media and new interactions. New Interaction Orders, New Mobile Publics Workshop, Lancaster, April 13-14. 
+
+» **Perry, M.** (2009) Ethnographic and documentary field methods. In Love, S. (Ed.). *Handbook of mobile technology research methods*. New York: Nova.
 
 » Kanis, M., **Perry, M.** and Brinkman, W-P. (2008) Minimal connectedness: exploring the effects of positive messaging using mobile technology[link](http://portal.acm.org/citation.cfm?id=1358708). In CHI’08 Extended Abstracts on Human Factors in Computing Systems, Florence, Italy, April 5-10 2008, 2513-2522.
 
@@ -104,7 +106,11 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Lee, H. and **Perry, M.** (2001) [Contextualising Virtuality: Polychronicity and Multipresence.](http://people.brunel.ac.uk/%7Ecssrmjp/homefiles/selected-publications/Lee_Perry.pdf) Proceedings of theInternational Conference on Spacing and Timing: Rethinking Globalization & Standardization, Palermo, Italy, 1-3 November 2001.
 
-» Brown, B. and **Perry, M.**(2000) [Why don’t telephones have off-switches? Understanding the use of everyday technologies.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/phones.pdf) Interacting with Computers,12 (6), p. 623-634.** Ubiquitous Computing **» **Perry, M**., Normark, D. and Juhlin, O. (2010) Laying waste: object ownership, accountability, shared responsibility and social control. Space and Culture, 10 (13), 75-94.
+» Brown, B. and **Perry, M.**(2000) [Why don’t telephones have off-switches? Understanding the use of everyday technologies.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/phones.pdf) Interacting with Computers,12 (6), p. 623-634.
+
+**Ubiquitous Computing**
+
+» **Perry, M**., Normark, D. and Juhlin, O. (2010) Laying waste: object ownership, accountability, shared responsibility and social control. Space and Culture, 10 (13), 75-94.
 
 » Kanis, M., Brinkman, W-P. and **Perry, M.** (2009) Designing for positive disclosure: What do you like today?International Journal of Industrial Ergonomics, 39 (3), 564-572.
 
@@ -116,7 +122,11 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Brown, B. and **Perry, M.** (2002) [Of maps and guidebooks: designing geographical technologies.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ofmaps.rtf) In Procedings of DIS2002 – ACM Conference on Designing Interactive Systems: processes, practices, methods, and techniques. London, UK, 25-28 June, 2002 , 246-254.
 
-» Dowdall, A. and **Perry, M.**(2001) [The Millennium Home: domestic technology to support independent-living older people.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/Equator_workshop.doc) 1st Equator IRC Workshop on Ubiquitous Computing in Domestic Environments, Nottingham, Sept 13-14.** Domestic Technology **» **Perry, M.** and Rachovides, D. (2007) [Entertaining situated messaging at home.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/entertaining_at_home.pdf) CSCW: the Journal of Collaborative Computing, 16(1-2), 99-128.
+» Dowdall, A. and **Perry, M.**(2001) [The Millennium Home: domestic technology to support independent-living older people.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/Equator_workshop.doc) 1st Equator IRC Workshop on Ubiquitous Computing in Domestic Environments, Nottingham, Sept 13-14.
+
+**Domestic Technology**
+
+» **Perry, M.** and Rachovides, D. (2007) [Entertaining situated messaging at home.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/entertaining_at_home.pdf) CSCW: the Journal of Collaborative Computing, 16(1-2), 99-128.
 
 » Taylor, A.S., Harper, R., Swan, L., Izadi, S. Sellen, A. **Perry, M.** (2007) Homes that make us smart. *Personal and Ubiquitous Computing*, 11(5), 383-393.
 
@@ -126,7 +136,11 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » **Perry, M.** and Rachovides, D. (2006) [At home with the on_message@home system.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ITathome_chi2006%20.pdf) ACM CHI Workshop: ‘IT@Home: Unravelling Complexities of Networked Devices in the Home’, 2006.
 
-» Swan, L., Izadi, S., Taylor, A.S., Sellen, A., Harper R. and **Perry, M.**(2006) Rethinking the “Smart” Home. 1st International Symposium on Intelligent Environments, Homerton College, Cambridge, UK.** Collaborative Displays **» Georgiou, O., Limerick, H., Corenthy, L., Maksymenko, M., Frish, S., Kim, J.R.,** Perry, M.**, Müller J., and Bachynskyi, M. (2019) Mid-Air Haptic Interfaces for Interactive Digital Signage and Kiosks. In CHI Conference on Human Factors in Computing Systems Extended Abstracts (CHI’19 Extended Abstracts), May 4-9, 2019, Glasgow, Scotland, UK. ACM, New York, NY, USA.
+» Swan, L., Izadi, S., Taylor, A.S., Sellen, A., Harper R. and **Perry, M.**(2006) Rethinking the “Smart” Home. 1st International Symposium on Intelligent Environments, Homerton College, Cambridge, UK.
+
+**Collaborative Displays**
+
+» Georgiou, O., Limerick, H., Corenthy, L., Maksymenko, M., Frish, S., Kim, J.R.,**Perry, M.**, Müller J., and Bachynskyi, M. (2019) Mid-Air Haptic Interfaces for Interactive Digital Signage and Kiosks. In CHI Conference on Human Factors in Computing Systems Extended Abstracts (CHI’19 Extended Abstracts), May 4-9, 2019, Glasgow, Scotland, UK. ACM, New York, NY, USA.
 
 » Jamil, I., Montero, C.S., **Perry, M.**, O’Hara, K., Karnik, A., Pihlainen, K., Marshall, M. T., Jha, S., Gupta, S. & Subramanian, S. (2017) Collaborating around Digital Tabletops: Children’s Physical Strategies from India, the UK and Finland. *ACM Transactions on Computer-Human Interaction*, 24(3) Article 23. DOI: [doi.org/10.1145/3058551](https://doi.org/10.1145/3058551).
 
@@ -185,8 +199,6 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 » Mandryk, R. Hancock, **Perry, M.** and Cox, A. (Eds.) (2018) Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems. ACM, New York, NY, USA. (3190 page volume)
 
 » Abdulhamid, N.G., **Perry, M.** and Kashefi, A. (2018) Process Workflow in Crowdsourced Digital Disaster Responses. *Proc. 10th Int. Conf. on Social Informatics*(SocInfo 2018), St.Petersburg, Russia, September 25-28, 2018. LNCS 11185, 3-22.
-
-» Tasoudis, S. & **Perry, M.** (2018) Participatory prototyping to inform the development of a remote UX. *Multimodal Technologies and Interaction*, *2*, 74. doi:10.3390/mti2040074.
 
 » Kuljis,J., Money, A.G., **Perry, M.**, Barnett, J., & Young, T. (2016) Technology assisted self-testing and management of oral anticoagulation therapy: A qualitative patient-focused study. Scandinavian Journal of Caring Sciences, (doi:10.1111/scs.12374).
 
