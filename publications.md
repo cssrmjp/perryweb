@@ -20,7 +20,15 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 **Mobile Money and Digital Finance**
 
-» Lewis, M. & **Perry, M.** (2019) Follow the Money: Managing Personal Finance Digitally. Proc. ACM CHI’19, May 4-9, 2019, Glasgow, UK. ACM Press, New York, NY, USA. DOI: [doi.org/10.1145/3290605.3300620](https://doi.org/10.1145/3290605.3300620)
+» **Perry, M.**, Greiffenhagen, C. and Li, R. (2026) Disconnected Platforms, Networked Lives. Social bridging across fragmented payment systems in China. ACM Transactions on Computer-Human Interaction, 33 (1), Art.12 (Feb 2026), 28 pages. DOI: [doi.org/10.1145/3777906](https://doi.org/10.1145/3777906)
+
+» **Perry, M.** (2026). Designing Financial Interactions. In: Vanderdonckt, J., Palanque, P., Winckler, M. (eds) Handbook of Human Computer Interaction. Springer Nature, Switzerland, Cham., 1-19. https://doi.org/10.1007/978-3-319-27648-9_118-1
+
+» Satjawisate, S, **Perry, M.**, and Suriyapaiboonwattana, K. (2026) Collaborative Work in Government-to-Person Payments: Interactions Around Cash and Digital Transfers. FinTech, 5 (4), 112; DOI: [https://doi.org/10.3390/fintech5040112](doi.org/10.3390/fintech5040112).
+
+» Li, S, Greiffenhagen, C. and **Perry, M.** (2024) A retail perspective on China’s CBDC: Differences that don’t make a difference? In Proc. 17th Behavioural Finance Working Group conference, June 6-7, 2024, London, UK. 
+
+» Lewis, M. & **Perry, M.** (2019) Follow the Money: Managing Personal Finance Digitally. Proc. ACM CHI’19, May 4-9, 2019, Glasgow, UK. ACM Press, New York, NY, USA. DOI: [doi.org/10.1145/3290605.3300620](doi.org/10.1145/3290605.3300620)
 
 » Fereirra, J. & **Perry, M.**(2019) From Transactions to Interactions: Social Considerations for Digital Money. In Lynn, Mooney, Rosati and Cummins(Eds.) *Disrupting Finance: Fintech and Strategy in the 21stCentury*, p. 121-132. Palgrave Macmillan / Springer Nature: Switzerland.
 
@@ -40,11 +48,15 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Kaye, J., Vertesi, J., Ferreira, J., Brown, B. and **Perry, M.** (2014) #CHImoney: financial interactions, digital cash, capital exchange and mobile money. In* Extended Abstracts on Human Factors in Computing Systems*. ACM, New York, NY, USA, 111-114.
 
-**Video**
+**Collaborative Video**
 
-**» Perry, M.**, Broth, M., Engström, A. and Juhlin, O. (2019) Visual narrative and temporal relevance: segueing instant replay into live broadcast TV. *Symbolic Interaction, 42 *(1), 98-126. DOI: [doi.org/10.1002/symb.408](https://doi.org/10.1002/symb.408)
+» Reeves, S., Greiffenhagen, C. and **Perry, M.** (2024) Back to the control room: Managing artistic work. Computer Supported Cooperative Work: The Journal of Collaborative Computing and Work Practices, 33, 59–102. DOI: doi.org/10.1007/s10606-022-09436-5 
 
-**» Perry, M.**, Juhlin, O. and Engström, A. (2014) Dealing with time, just in time: sense-making and clip allocation in multi-person, multi-stream, live replay TV production. In Broth, Laurier and Mondada (Eds.) *Studies of Video Practices: video at work*, p. 262-286. NY: Routledge.
+» Koumpounis, S. and **Perry, M.** (2023) Blockchain-based electronic health record system with patient-centred data access control. 2023 IEEE/ACM 6th International Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB), Melbourne, Australia, May 14-20, p.17-24, doi: 10.1109/WETSEB59161.2023.00008. 
+
+» **Perry, M.**, Broth, M., Engström, A. and Juhlin, O. (2019) Visual narrative and temporal relevance: segueing instant replay into live broadcast TV. *Symbolic Interaction, 42 *(1), 98-126. DOI: [doi.org/10.1002/symb.408](https://doi.org/10.1002/symb.408)
+
+» **Perry, M.**, Juhlin, O. and Engström, A. (2014) Dealing with time, just in time: sense-making and clip allocation in multi-person, multi-stream, live replay TV production. In Broth, Laurier and Mondada (Eds.) *Studies of Video Practices: video at work*, p. 262-286. NY: Routledge.
 
 » Engström, A., **Perry, M.** and Juhlin, O. (2012). Mediated Viewing and Amateur Vision: recreational orientation in collaborative video production. Proceedings of *ACM CSCW* *2012* (Feb 11-15, 2012), Seattle, WA, USA. **Winner: Best Paper Award** (in top 1% of 415 conference submissions).
 
@@ -58,7 +70,11 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Engström, A., Esbjornsson, M., Juhlin, O. and **Perry, M.**(2008) Producing Collaborative Video: Developing an Interactive User Experience for Mobile TV. Proceedings of UXTV 2008: First International Conference on Designing Interactive User Experiences for TV and Video, Oct 22-24, Mountain View, CA, USA.
 
-**Mobile Work and Computing**
+**Other CSCW, Mobile Work and Computing**
+
+» Abdulhamid, N.G., P**erry, M.**, Kashefi, A. and Ayoung, D.A. (2021) Harnessing social and collaborative tools in digital disaster response work: implications for the design and practice. Information Development, 37(3), 525–537. doi.org/10.1177/0266666920932268
+
+» Abdulhamid, N.G., **Perry, M.** and Kashefi, A. (2019) Towards an understanding of digital disaster response workflow in humanitarian emergencies. Journal of Web Science, Volume 7, doi.org/10.34962/jws-74. 
 
 » Tasoudis, S. & **Perry, M.** (2018) Participatory prototyping to inform the development of a remote UX. *Multimodal Technologies and Interaction, 2*, 74. doi:10.3390/mti2040074.
 
