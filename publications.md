@@ -30,7 +30,7 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Lewis, M. & **Perry, M.** (2019) Follow the Money: Managing Personal Finance Digitally. Proc. ACM CHI’19, May 4-9, 2019, Glasgow, UK. ACM Press, New York, NY, USA. DOI: [doi.org/10.1145/3290605.3300620](doi.org/10.1145/3290605.3300620)
 
-» Fereirra, J. & **Perry, M.**(2019) From Transactions to Interactions: Social Considerations for Digital Money. In Lynn, Mooney, Rosati and Cummins(Eds.) *Disrupting Finance: Fintech and Strategy in the 21stCentury*, p. 121-132. Palgrave Macmillan / Springer Nature: Switzerland.
+» Fereirra, J. & **Perry, M.** (2019) From Transactions to Interactions: Social Considerations for Digital Money. In Lynn, Mooney, Rosati and Cummins(Eds.) *Disrupting Finance: Fintech and Strategy in the 21stCentury*, p. 121-132. Palgrave Macmillan / Springer Nature: Switzerland.
 
 » **Perry, M.** & Ferreira, J. (2018) Moneywork: Practices of Use and Social Interaction around Digital and Analog Money. *ACM Transactions on Computer-Human Interaction*, 24(6), Article 41, 32 pages. DOI: [doi.org/10.1145/3162082](https://doi.org/10.1145/3162082).
 
