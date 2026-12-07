@@ -52,8 +52,6 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Reeves, S., Greiffenhagen, C. and **Perry, M.** (2024) Back to the control room: Managing artistic work. Computer Supported Cooperative Work: The Journal of Collaborative Computing and Work Practices, 33, 59–102. DOI: doi.org/10.1007/s10606-022-09436-5 
 
-» Koumpounis, S. and **Perry, M.** (2023) Blockchain-based electronic health record system with patient-centred data access control. 2023 IEEE/ACM 6th International Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB), Melbourne, Australia, May 14-20, p.17-24, doi: 10.1109/WETSEB59161.2023.00008. 
-
 » **Perry, M.**, Broth, M., Engström, A. and Juhlin, O. (2019) Visual narrative and temporal relevance: segueing instant replay into live broadcast TV. *Symbolic Interaction, 42 *(1), 98-126. DOI: [doi.org/10.1002/symb.408](https://doi.org/10.1002/symb.408)
 
 » **Perry, M.**, Juhlin, O. and Engström, A. (2014) Dealing with time, just in time: sense-making and clip allocation in multi-person, multi-stream, live replay TV production. In Broth, Laurier and Mondada (Eds.) *Studies of Video Practices: video at work*, p. 262-286. NY: Routledge.
@@ -70,11 +68,7 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Engström, A., Esbjornsson, M., Juhlin, O. and **Perry, M.**(2008) Producing Collaborative Video: Developing an Interactive User Experience for Mobile TV. Proceedings of UXTV 2008: First International Conference on Designing Interactive User Experiences for TV and Video, Oct 22-24, Mountain View, CA, USA.
 
-**Other CSCW, Mobile Work and Computing**
-
-» Abdulhamid, N.G., P**erry, M.**, Kashefi, A. and Ayoung, D.A. (2021) Harnessing social and collaborative tools in digital disaster response work: implications for the design and practice. Information Development, 37(3), 525–537. doi.org/10.1177/0266666920932268
-
-» Abdulhamid, N.G., **Perry, M.** and Kashefi, A. (2019) Towards an understanding of digital disaster response workflow in humanitarian emergencies. Journal of Web Science, Volume 7, doi.org/10.34962/jws-74. 
+**Mobile Work and Computing**
 
 » Tasoudis, S. & **Perry, M.** (2018) Participatory prototyping to inform the development of a remote UX. *Multimodal Technologies and Interaction, 2*, 74. doi:10.3390/mti2040074.
 
@@ -92,17 +86,17 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Cycil, C., Laurier, E. & **Perry, M.** (2012) The moving family car, media and new interactions. New Interaction Orders, New Mobile Publics Workshop, Lancaster, April 13-14. **» Perry, M.** (2009) Ethnographic and documentary field methods. In Love, S. (Ed.). *Handbook of mobile technology research methods*. New York: Nova.
 
-» Kanis, M., **Perry, M.** and Brinkman, W-P. (2008) [Minimal connectedness: exploring the effects of positive messaging using mobile technology](http://portal.acm.org/citation.cfm?id=1358708). In CHI’08 Extended Abstracts on Human Factors in Computing Systems, Florence, Italy, April 5-10 2008, 2513-2522.
+» Kanis, M., **Perry, M.** and Brinkman, W-P. (2008) Minimal connectedness: exploring the effects of positive messaging using mobile technology[link](http://portal.acm.org/citation.cfm?id=1358708). In CHI’08 Extended Abstracts on Human Factors in Computing Systems, Florence, Italy, April 5-10 2008, 2513-2522.
 
-» Laurier, E., Lorimer, H., Brown, B., Jones, O., Juhlin, O., Noble, A., **Perry, M.**, Pica, D., Sormani, P., Strebel,I., Swan, L., Taylor, A. S., Watts, L. and Weilenmann, A. (2008) [Driving and passengering: notes on the ordinary organisation of car travel](http://web.ges.gla.ac.uk/%7eelaurier/Habitable_Cars/texts/Passengering.pdf). Mobilities, 3(1), 1-23.
+» Laurier, E., Lorimer, H., Brown, B., Jones, O., Juhlin, O., Noble, A., **Perry, M.**, Pica, D., Sormani, P., Strebel,I., Swan, L., Taylor, A. S., Watts, L. and Weilenmann, A. (2008) Driving and passengering: notes on the ordinary organisation of car travel[link](http://web.ges.gla.ac.uk/%7eelaurier/Habitable_Cars/texts/Passengering.pdf). Mobilities, 3(1), 1-23.
 
-» **Perry, M.** and Brodie, J. (2005) [Virtually connected, practically mobile.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/virtual_mobile_work.pdf) In Andriesson and Vartiainen (Eds.) Mobile Virtual Work: a new paradigm, p. 97-127, Berlin: Springer.
+» **Perry, M.** and Brodie, J. (2005) Virtually connected, practically mobile. [link](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/virtual_mobile_work.pdf) In Andriesson and Vartiainen (Eds.) Mobile Virtual Work: a new paradigm, p. 97-127, Berlin: Springer.
 
-» Love, S. and **Perry, M.** (2004) [Dealing with mobile conversations in public places: some implications for the design of socially intrusive technologies.](http://people.brunel.ac.uk/%7Ecssrmjp/homefiles/selected-publications/public_mobile.pdf) Short paper, In Proc CHI’04, Vienna, Austria.
+» Love, S. and **Perry, M.** (2004) Dealing with mobile conversations in public places: some implications for the design of socially intrusive technologies. [link](http://people.brunel.ac.uk/%7Ecssrmjp/homefiles/selected-publications/public_mobile.pdf) Short paper, In Proc CHI’04, Vienna, Austria.
 
-» **Perry, M.**, O’Hara, K., Sellen, A. Harper, R. & Brown, B.A.T. (2001) [Dealing with mobility: understanding access anytime, anywhere.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ACCESS.pdf) ACM Transactions on Computer-Human Interaction (ToCHI), 4(8), p. 1-25.
+» **Perry, M.**, O’Hara, K., Sellen, A. Harper, R. & Brown, B.A.T. (2001) Dealing with mobility: understanding access anytime, anywhere.[link](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ACCESS.pdf) ACM Transactions on Computer-Human Interaction (ToCHI), 4(8), p. 1-25.
 
-» O’Hara, K. and **Perry, M.** (2001) [Shopping anytime, anywhere.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/oharaandperry.PDF) Short paper: CHI 2001, Seattle, Washington.
+» O’Hara, K. and **Perry, M.** (2001) Shopping anytime, anywhere. [link](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/oharaandperry.PDF) Short paper: CHI 2001, Seattle, Washington.
 
 » O’Hara, K., **Perry, M.**, Sellen, A.J. and Brown, B. A. T. (2001) [Exploring the relationship between mobile phone and document use during business travel.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/mobilityworkshop.pdf) In Brown, B., Green, N., Harper, R. (Eds) Wireless World: social and interactional implications of wireless technology. Springer Verlag.
 
@@ -160,25 +154,33 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » **Perry, M.** (2013) Distributed Cognition. In Paschler, H. (Ed.), *Sage Encyclopedia of the Mind*. Thousand Oaks, CA: Sage Publications.
 
-» Perry, M. (2010) Socially distributed cognition in loosely coupled systems. AI and Society, 25, 387-400.
+» **Perry, M.** (2010) Socially distributed cognition in loosely coupled systems. AI and Society, 25, 387-400.
 
-» Spinelli, G., Perry, M., O’Hara, K. (2005) Understanding complex cognitive systems: the role of space in the organisation of collaborative work. Cognition Technology and Work, 7, 111-118.
+» Spinelli, G., **Perry, M.**, O’Hara, K. (2005) Understanding complex cognitive systems: the role of space in the organisation of collaborative work. Cognition Technology and Work, 7, 111-118.
 
-» Perry, M., O’Hara, K., Spinelli, G. and Sharpe, B. (2003) [The role of space in socially distributed cognition: some issues for cognitive engineering.](http://www.ccm.ua.edu/pdfs/178.pdf) 25th Annual meeting of the cognitive science society (Cogsci 2003), Boston, USA, 31 July – 2 August, 916-921.
+» **Perry, M.**, O’Hara, K., Spinelli, G. and Sharpe, B. (2003) [The role of space in socially distributed cognition: some issues for cognitive engineering.](http://www.ccm.ua.edu/pdfs/178.pdf) 25th Annual meeting of the cognitive science society (Cogsci 2003), Boston, USA, 31 July – 2 August, 916-921.
 
-» Perry, M. (2003) Distributed Cognition. In J.M. Carroll (Ed.) [HCI Models, Theories, and Frameworks: Toward an Interdisciplinary Science](http://www.amazon.com/exec/obidos/ASIN/1558608087/qid=1073664662/103-0409026-5066258). San Francisco: Morgan Kaufmann Publishers.
+» **Perry, M.** (2003) Distributed Cognition. In J.M. Carroll (Ed.) [HCI Models, Theories, and Frameworks: Toward an Interdisciplinary Science](http://www.amazon.com/exec/obidos/ASIN/1558608087/qid=1073664662/103-0409026-5066258). San Francisco: Morgan Kaufmann Publishers.
 
-» Perry, M. (1999) [The application of individually and socially distributed cognition in workplace studies: Two peas in a pod?](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/peasinapod.pdf) In S. Bagnara (Ed.) Proceedings of the European Conference on Cognitive Science – ECCS ’99, 27th – 30th October, Certosa di Pontignano, Siena, Italy, 87-92.
+» **Perry, M.** (1999) [The application of individually and socially distributed cognition in workplace studies: Two peas in a pod?](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/peasinapod.pdf) In S. Bagnara (Ed.) Proceedings of the European Conference on Cognitive Science – ECCS ’99, 27th – 30th October, Certosa di Pontignano, Siena, Italy, 87-92.
 
-» Perry, M. Fruchter, R. and Rosenberg, D. (1999) [Co-ordinating distributed knowledge: an investigation into the use of an organisational memory.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/UK_OrgMem.pdf) Cognition, Technology and Work, 1, p. 142-152.
+» **Perry, M.** Fruchter, R. and Rosenberg, D. (1999) [Co-ordinating distributed knowledge: an investigation into the use of an organisational memory.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/UK_OrgMem.pdf) Cognition, Technology and Work, 1, p. 142-152.
 
-» Perry, M. and Sanderson, D. (1998) [Co-ordinating joint design work: the role of communication and artefacts.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/co-ordinating_joint_design.pdf) Design Studies, 19, 3, p. 273-288.
+» **Perry, M.** and Sanderson, D. (1998) [Co-ordinating joint design work: the role of communication and artefacts.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/co-ordinating_joint_design.pdf) Design Studies, 19, 3, p. 273-288.
 
-» Perry, M. (1998) [Process, representation and taskworld: distributed cognition and the organisation of information.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ISIC.pdf) InExploring the Contexts of Information Behaviour, Eds. Wilson and Allen. London: Taylor Graham. p. 552-567.
+» **Perry, M.** (1998) [Process, representation and taskworld: distributed cognition and the organisation of information.](http://people.brunel.ac.uk/~cssrmjp/homefiles/selected-publications/ISIC.pdf) InExploring the Contexts of Information Behaviour, Eds. Wilson and Allen. London: Taylor Graham. p. 552-567.
 
-» Perry, M. (1997) [Distributed Cognition and Computer Supported Collaborative Design: The Organisation of Work in Construction Engineering.](http://people.brunel.ac.uk/~cssrmjp/MP_thesis/thesis.html) PhD Thesis, Brunel University, UK (completed 1997).
+» **Perry, M.** (1997) [Distributed Cognition and Computer Supported Collaborative Design: The Organisation of Work in Construction Engineering.](http://people.brunel.ac.uk/~cssrmjp/MP_thesis/thesis.html) PhD Thesis, Brunel University, UK (completed 1997).
 
-**Other HCI **» Mandryk, R. Hancock, **Perry, M.** and Cox, A. (Eds.) (2018) Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. ACM, New York, NY, USA. (8198 page volume)
+**Other HCI**
+
+» Koumpounis, S. and **Perry, M.** (2023) Blockchain-based electronic health record system with patient-centred data access control. 2023 IEEE/ACM 6th International Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB), Melbourne, Australia, May 14-20, p.17-24, doi: 10.1109/WETSEB59161.2023.00008. 
+
+» Abdulhamid, N.G., **Perry, M.**, Kashefi, A. and Ayoung, D.A. (2021) Harnessing social and collaborative tools in digital disaster response work: implications for the design and practice. Information Development, 37(3), 525–537. doi.org/10.1177/0266666920932268
+
+» Abdulhamid, N.G., **Perry, M.** and Kashefi, A. (2019) Towards an understanding of digital disaster response workflow in humanitarian emergencies. Journal of Web Science, Volume 7, doi.org/10.34962/jws-74. 
+
+» Mandryk, R. Hancock, **Perry, M.** and Cox, A. (Eds.) (2018) Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. ACM, New York, NY, USA. (8198 page volume)
 
 » Mandryk, R. Hancock, **Perry, M.** and Cox, A. (Eds.) (2018) Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems. ACM, New York, NY, USA. (3190 page volume)
 
@@ -186,16 +188,16 @@ Unpublished work – not submitted/in submission and some now quite old, but pot
 
 » Tasoudis, S. & **Perry, M.** (2018) Participatory prototyping to inform the development of a remote UX. *Multimodal Technologies and Interaction*, *2*, 74. doi:10.3390/mti2040074.
 
-» Kuljis,J., Money, A.G., Perry, M., Barnett, J., & Young, T. (2016) Technology assisted self-testing and management of oral anticoagulation therapy: A qualitative patient-focused study. Scandinavian Journal of Caring Sciences, (doi:10.1111/scs.12374).
+» Kuljis,J., Money, A.G., **Perry, M.**, Barnett, J., & Young, T. (2016) Technology assisted self-testing and management of oral anticoagulation therapy: A qualitative patient-focused study. Scandinavian Journal of Caring Sciences, (doi:10.1111/scs.12374).
 
-» Jacques, J.T., Perry, M., and Kristensson, P.O. (2015) Differentiation of online text-based advertising and the effect on users’ click behavior. Computers in Human Behavior, 50, September 2015, p.535–543 (doi:10.1016/j.chb.2015.04.031).
+» Jacques, J.T., **Perry, M.**, and Kristensson, P.O. (2015) Differentiation of online text-based advertising and the effect on users’ click behavior. Computers in Human Behavior, 50, September 2015, p.535–543 (doi:10.1016/j.chb.2015.04.031).
 
 » Roubert, F. and **Perry, M.** (2013) Putting the lab in the lab book: supporting coordination in large, multi-site research. Proc. BCS HCI 2013, London, UK. Love, Hone, and McEwan (Eds.), Article 12, 10 pages.
 
-» Condon, C., Perry, M. and O’Keefe, R.M. (2004) Denotation and connotation in the human-computer interface: The ‘Save as…’ command. Behaviour and Information Technology, 23 (1), 21-31.
+» Condon, C., **Perry, M.** and O’Keefe, R.M. (2004) Denotation and connotation in the human-computer interface: The ‘Save as…’ command. Behaviour and Information Technology, 23 (1), 21-31.
 
-» Perry, M. (2003) (IS)4: Is Information Systems Interesting in Itself? European Journal of Information Systems, 12 (3), 231-234.
+» **Perry, M.** (2003) (IS)4: Is Information Systems Interesting in Itself? European Journal of Information Systems, 12 (3), 231-234.
 
-» O’Keefe, R.M., Cole, M., Chau, P.Y.K., Massey, A., Montoya-Weiss, M. and Perry, M. (2000) From the User Interface to the Consumer Interface: Results from a Global Experiment. International Journal of Human-Computer Studies, 53, 611-628.
+» O’Keefe, R.M., Cole, M., Chau, P.Y.K., Massey, A., Montoya-Weiss, M. and **Perry, M.** (2000) From the User Interface to the Consumer Interface: Results from a Global Experiment. International Journal of Human-Computer Studies, 53, 611-628.
 
 Return to [[Brunel University](http://www.brunel.ac.uk/)] [[CS departmental pages](http://www.brunel.ac.uk/cedps/computer-science)] [[CS staff pages](http://www.brunel.ac.uk/cedps/computer-science/people)]
