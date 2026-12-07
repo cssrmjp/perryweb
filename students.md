@@ -14,7 +14,7 @@ I am especially looking for great doctoral students in the area that I call FinU
 
 I am not currently supervising any doctoral researchers - why not apply?
 
-Applicants are **recommended** to closely **look at my publications** and research interests before applying to ensure that I am a suitable advisor. Critically, I am a **qualitative** researcher, and any applications should address this. I will reject applications obviously written by **Generative AI**: I am interested in your ideas and research abilities, not those of ChatGPT, Gemini or any other LLM!
+Applicants are **recommended **to closely** look at my publications **and research interests before applying to ensure that I am a suitable advisor. Critically, I am a** qualitative **researcher, and any applications should address this. I will reject applications obviously written by** Generative AI**: I am interested in your ideas and research abilities, not those of ChatGPT, Gemini or any other LLM!
 
 # Previous Students (12 graduated)
 

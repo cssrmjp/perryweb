@@ -6,9 +6,7 @@ permalink: /jobs-2/
 
 # Employment opportunities
 
-**Research Assistant/Fellow**
-
-No positions are currently available. However, we **will** be advertising shortly on the [Smart Money](https://smartmoneydesign.wordpress.com/) project for a Postdoctoral Research Fellow to join our team at Brunel.
+**Research Assistant/Fellow **No positions are currently available. However, we **will** be advertising shortly on the [Smart Money](https://smartmoneydesign.wordpress.com/) project for a Postdoctoral Research Fellow to join our team at Brunel.
 
 <span class="highlight-red">Please watch this space!</span>
 
